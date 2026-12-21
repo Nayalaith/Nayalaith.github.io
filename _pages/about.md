@@ -10,7 +10,7 @@ profile:
   image_circular: false # crops the image to make it circular
   more_info: >
     <p>Innopolis, Republic of Tatarstan, Russia</p>
-    <p><a href="mailto:nayallaith2002@gmail.com">nayallaith2002@gmail.com</a></p>
+    <p><a href="mailto:nayallaith@gmail.com">nayallaith@gmail.com</a></p>
     <p><a href="mailto:l.nayal@innopolis.university">l.nayal@innopolis.university</a></p>
 
 selected_papers: true # includes a list of papers marked as "selected={true}"

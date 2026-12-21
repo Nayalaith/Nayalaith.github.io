@@ -2,7 +2,7 @@
 layout: page
 title: Movies Recommendation System Using BERT
 description: A transformer-based recommendation system using BERT embeddings, FastAPI, and Streamlit.
-importance: 2
+importance: 3
 category: machine-learning
 ---
 

@@ -2,7 +2,7 @@
 layout: page
 title: Stamp Recognition Project
 description: Stamp detection, classification, and comparison using machine learning and computer vision.
-importance: 3
+importance: 4
 category: machine-learning
 ---
 

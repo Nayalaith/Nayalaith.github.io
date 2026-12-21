@@ -2,7 +2,7 @@
 layout: page
 title: Sudoku Classification Project - CNN vs Generative Models
 description: Classifying Sudoku and non-Sudoku images with AE, VAE, and CNN architectures.
-importance: 1
+importance: 2
 category: machine-learning
 ---
 

@@ -25,7 +25,7 @@ ninja.data = [{
           },
         },{id: "nav-cv",
           title: "CV",
-          description: "Academic CV, research experience, publications, achievements, and selected projects.",
+          description: "CV of Laith Nayal, a Computer Science graduate, M.Sc. Artificial Intelligence student, and machine learning researcher.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/cv/";
@@ -411,6 +411,9 @@ ninja.data = [{
           description: "",
           section: "News",},{id: "news-released-vpysano-вписано-our-flux-2-klein-adaptation-for-russian-and-english-scene-text-editing-together-with-bilingual-lora-checkpoints-evaluation-code-and-the-861-image-vpysano-russian-bench",
           title: 'Released Vpysano (Вписано), our FLUX.2 Klein adaptation for Russian and English scene-text editing,...',
+          description: "",
+          section: "News",},{id: "news-graduated-from-innopolis-university-with-a-b-sc-in-computer-science-in-july-2026-and-began-an-m-sc-in-artificial-intelligence",
+          title: 'Graduated from Innopolis University with a B.Sc. in Computer Science in July 2026...',
           description: "",
           section: "News",},{id: "projects-movies-recommendation-system-using-bert",
           title: 'Movies Recommendation System Using BERT',

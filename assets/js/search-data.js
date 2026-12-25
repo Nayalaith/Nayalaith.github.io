@@ -409,6 +409,9 @@ ninja.data = [{
             },},{id: "news-received-the-student-of-the-year-award-for-excellent-scientific-achievements",
           title: 'Received the Student of the Year award for excellent scientific achievements.',
           description: "",
+          section: "News",},{id: "news-released-vpysano-вписано-our-flux-2-klein-adaptation-for-russian-and-english-scene-text-editing-together-with-bilingual-lora-checkpoints-evaluation-code-and-the-861-image-vpysano-russian-bench",
+          title: 'Released Vpysano (Вписано), our FLUX.2 Klein adaptation for Russian and English scene-text editing,...',
+          description: "",
           section: "News",},{id: "projects-movies-recommendation-system-using-bert",
           title: 'Movies Recommendation System Using BERT',
           description: "A transformer-based recommendation system using BERT embeddings, FastAPI, and Streamlit.",
@@ -424,6 +427,11 @@ ninja.data = [{
           description: "Classifying Sudoku and non-Sudoku images with AE, VAE, and CNN architectures.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/sudoku-classification/";
+            },},{id: "projects-vpysano-вписано",
+          title: 'Vpysano (Вписано)',
+          description: "Bilingual scene-text editing with FLUX.2 Klein for natural Russian and English text replacement in photographs.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/vpysano/";
             },},{id: "teachings-data-science-fundamentals",
           title: 'Data Science Fundamentals',
           description: "This course covers the foundational aspects of data science, including data collection, cleaning, analysis, and visualization. Students will learn practical skills for working with real-world datasets.",
@@ -446,7 +454,7 @@ ninja.data = [{
         title: 'email',
         section: 'Socials',
         handler: () => {
-          window.open("mailto:%6E%61%79%61%6C%6C%61%69%74%68%32%30%30%32@%67%6D%61%69%6C.%63%6F%6D", "_blank");
+          window.open("mailto:%6E%61%79%61%6C%6C%61%69%74%68@%67%6D%61%69%6C.%63%6F%6D", "_blank");
         },
       },{
         id: 'social-github',

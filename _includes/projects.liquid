@@ -28,6 +28,13 @@
               {% endif %}
             </div>
           {% endif %}
+          {% if project.gitlab %}
+            <div class="github-icon">
+              <div class="icon" data-toggle="tooltip" title="GitLab Repository">
+                <a href="{{ project.gitlab }}"><i class="fa-brands fa-gitlab gh-icon"></i></a>
+              </div>
+            </div>
+          {% endif %}
         </div>
       </div>
     </div>

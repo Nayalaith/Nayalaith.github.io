@@ -211,6 +211,7 @@ cv:
 
     Projects:
       - name: Sudoku Classification Project - CNN vs Generative Models
+        url: https://github.com/Nayalaith/CV-Project
         summary: >
           Classified Sudoku and non-Sudoku images using Auto-Encoders, Variational Auto-Encoders,
           and Convolutional Neural Networks on data based on MNIST digits.
@@ -219,6 +220,7 @@ cv:
           - Evaluated performance on 3x3 Sudoku and non-Sudoku image data.
 
       - name: Movies Recommendation System Using BERT
+        url: https://github.com/Nayalaith/Movies-Recommendation-System
         summary: >
           Built a transformer-based movie and series recommendation system using BERT embeddings,
           FastAPI, and Streamlit.
@@ -226,6 +228,7 @@ cv:
           - Processed data, generated embeddings, exposed an API, and built a user-facing interface.
 
       - name: Stamp Recognition Project
+        url: https://gitlab.pg.innopolis.university/stamp-project-group1/project-test
         summary: >
           Developed a stamp detection, classification, and comparison solution using machine learning
           and computer vision techniques.

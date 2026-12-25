@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: Computer Science student at Innopolis University. AI researcher in generative modeling, computer vision, multimodality, and world models.
+subtitle: Computer Science graduate and M.Sc. Artificial Intelligence student at Innopolis University. AI researcher in generative modeling, computer vision, multimodality, and world models.
 
 profile:
   align: right
@@ -27,8 +27,9 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I am a Computer Science B.S. student at [Innopolis University](https://innopolis.university/en/) and a researcher working
-across generative modeling, computer vision, multimodality, and world models.
+I graduated from [Innopolis University](https://innopolis.university/en/) with a B.Sc. in Computer Science in July 2026. I am now an
+M.Sc. Artificial Intelligence student at Innopolis University and a researcher working across generative modeling, computer vision,
+multimodality, and world models.
 
 I currently work as a researcher in the Multimodal Generative AI Research in Industry joint laboratory of Fusion Brain at AIRI and
 Innopolis University. My work focuses on controllable generative models for scene text editing and multilingual text rendering, as well

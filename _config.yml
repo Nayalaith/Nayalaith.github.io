@@ -9,8 +9,8 @@ last_name: Nayal
 contact_note: >
   Best way to reach me is by email at nayallaith@gmail.com or l.nayal@innopolis.university.
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  Portfolio of Laith Nayal, a computer science student and AI researcher working on generative modeling,
-  computer vision, multimodality, and world models.
+  Portfolio of Laith Nayal, a Computer Science graduate, M.Sc. Artificial Intelligence student, and AI researcher
+  working on generative modeling, computer vision, multimodality, and world models.
 footer_text: >
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
